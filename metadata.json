@@ -1,0 +1,7 @@
+{
+  "name": "VERSION 2",
+  "description": "Asistente bancario por voz diseñado para personas mayores, enfocado en accesibilidad y acompañamiento digital.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
